@@ -5,14 +5,24 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "postinstall": "prisma skills sync || exit 0"
+    "postinstall": "prisma skills sync || exit 0",
+    "contract:emit": "prisma contract emit"
   },
   "keywords": [],
   "type": "commonjs",
   "devDependencies": {
+    "@prisma/cli-engine": "^0.10.4",
+    "@prisma/prisma7": "^7.10.1",
     "@types/node": "^26.6.11",
     "prisma": "^8.0.0-rc.36",
     "ts-node": "^10.9.2",
     "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.10.1",
+    "@prisma/client": "^7.10.1",
+    "@prisma/orm-postgres": "^8.0.0-rc.25",
+    "dotenv": "^18.0.10",
+    "pg": "^8.23.1"
   }
 }
